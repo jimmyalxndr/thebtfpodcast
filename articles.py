@@ -15,6 +15,7 @@ YOUTUBE = {
     '14': 'DPqCCV0mvYc',
     '15': 'iL2_ngI3eC8',
     '16': '93toSIAvpME',
+    '17': 'MV9eboauaeQ',
 }
 
 def A(kicker, headline, deck, takes, body):
@@ -85,4 +86,14 @@ ARTICLES = {
         'From starting at Multiplex at 19 to Director of Construction at PDG, with an Ironman and two rounds of brain surgery along the way.',
         ['Josh shares his path from Multiplex at 19 to project manager on 80 Collins Street at 26.', 'He talks about his first mentor, Ben Hawker, and the week he slept under his desk to finish a handover.', 'After his last Ironman in 2024 he had two rounds of brain surgery in 10 months, and kept handing over the keys.'],
         '<p>Josh Griffiths joins Jake and Daniel for Episode 16. He talks about starting at Multiplex at 19, just out of school and working on projects around the $500 million mark, then becoming project manager on 80 Collins Street at 26.</p><p>Now Director of Construction at PDG, he talks about taking on an Ironman through long weeks on a tower. After his last one in 2024 he went from the fittest he had ever been to two rounds of brain surgery in 10 months, and he was still handing over the keys.</p>'),
+    '17': A('Guest: Darcy Holden', 'Darcy Holden on running Australia 108 at 25 and starting 2MORO Group',
+        'Project manager on Australia 108 at 25, then founder of 2MORO Group after Covid.',
+        ['Darcy was on Australia 108 from day one in 2015 and stayed nearly six years.', 'He brought in the handwritten book he made about the job, one of only five copies.', 'His team of 35, with an average age of 26, handed over 16 stages to residents while still building above them.', 'He talks about 15 nights in a row where the wind would not let them lift a single Starburst panel, and the drive home in tears.'],
+        '<p>Darcy Holden joins Jake and Daniel for Episode 17. He was project manager on Australia 108 at 25, from day one in 2015 for nearly six years. Australia 108 is Melbourne\'s tallest tower, over 100 storeys and more than 300 metres in the air, and the only 100-storey tower in the southern hemisphere. Daniel worked on 108 too, so this one was a bit of a reunion.</p><p>Darcy brought in the handwritten book he made about the job, one of only five copies. He takes us from 242 piles drilled 46 metres into Southbank silt up to the Starburst, cantilevered 20 metres over City Road. He is honest about what it cost, and about starting 2MORO Group after Covid, which has just turned five.</p>',
+        ),
 }
+
+# Episode 17: the RSS title still carries the old "tallest tower in the southern hemisphere" wording.
+# Use our own card title and URL on this site until the platform titles are corrected.
+ARTICLES['17']['card_title'] = 'Darcy Holden on running Australia 108 at 25 and starting 2MORO Group'
+ARTICLES['17']['slug'] = '17-darcy-holden-australia-108-2moro-group'

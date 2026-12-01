@@ -56,9 +56,9 @@ def fetch():
         img = item.find(ITUNES + 'image')
         article = ARTICLES.get(ep, {})
         out.append({
-            'title': title,
+            'title': article.get('card_title') or title,
             'episode': ep,
-            'slug': slugify(title, ep),
+            'slug': article.get('slug') or slugify(title, ep),
             'dateLabel': date_label(item.findtext('pubDate')),
             'duration': duration(item.findtext(ITUNES + 'duration') or '0'),
             'audioUrl': enc.get('url') if enc is not None else '',
