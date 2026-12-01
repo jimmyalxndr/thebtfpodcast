@@ -93,4 +93,14 @@ GUESTS = [
         'summary': 'Director of Construction at PDG who started at Multiplex at 19 and has delivered some of Melbourne\'s biggest jobs.',
         'body': '<p>Josh Griffiths started at Multiplex at 19, just out of school, on projects around the $500 million mark. At 26 he was project manager on 80 Collins Street, a $500 or $600 million job with around 50 staff. He is now Director of Construction at PDG.</p><p>On Behind the Facade he talks about his first mentor, Ben Hawker, and the week he slept under his desk at Collins Square to finish a handover. After his last Ironman in 2024 he had two rounds of brain surgery in 10 months, and he was still handing over the keys.</p>',
     },
+    {
+        'name': 'Darcy Holden',
+        'company': '2MORO Group',
+        'title': 'Founder',
+        'episode': '17',
+        'url': 'https://www.2morogroup.com.au/',
+        'linkedin': 'https://www.linkedin.com/in/darcy-holden-3948b852/',
+        'summary': 'Founder of 2MORO Group, who was project manager on Australia 108 at 25 years old.',
+        'body': '<p>Darcy Holden was project manager on Australia 108 at 25 years old. He was on the job from day one in 2015 and stayed nearly six years, leading a team of 35 with an average age of 26 through 16 staged handovers to residents while the tower was still being built above them.</p><p>After Covid he backed himself to start 2MORO Group, which has just turned five and now has its own tower cranes on site. On Behind the Facade he talks about the handwritten book he made about the job, the Starburst, and what it cost him personally.</p>',
+    },
 ]
