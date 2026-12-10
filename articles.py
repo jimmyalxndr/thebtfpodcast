@@ -16,6 +16,7 @@ YOUTUBE = {
     '15': 'iL2_ngI3eC8',
     '16': '93toSIAvpME',
     '17': 'MV9eboauaeQ',
+    '18': 'An1ksKSZTpo',
 }
 
 def A(kicker, headline, deck, takes, body):
@@ -91,9 +92,21 @@ ARTICLES = {
         ['Darcy was on Australia 108 from day one in 2015 and stayed nearly six years.', 'He brought in the handwritten book he made about the job, one of only five copies.', 'His team of 35, with an average age of 26, handed over 16 stages to residents while still building above them.', 'He talks about 15 nights in a row where the wind would not let them lift a single Starburst panel, and the drive home in tears.'],
         '<p>Darcy Holden joins Jake and Daniel for Episode 17. He was project manager on Australia 108 at 25, from day one in 2015 for nearly six years. Australia 108 is Melbourne\'s tallest tower, over 100 storeys and more than 300 metres in the air, and the only 100-storey tower in the southern hemisphere. Daniel worked on 108 too, so this one was a bit of a reunion.</p><p>Darcy brought in the handwritten book he made about the job, one of only five copies. He takes us from 242 piles drilled 46 metres into Southbank silt up to the Starburst, cantilevered 20 metres over City Road. He is honest about what it cost, and about starting 2MORO Group after Covid, which has just turned five.</p>',
         ),
+    '18': A('Hosts only', '#18 - Do This Before You Turn 40 Or You\'ll Spend The Rest Of Your Life Wishing You Had',
+        'Jake and Daniel are back in a brand new podcast room, nine months after they started and three moves later.',
+        ['Adelaide is signed and sealed, and site manager Brucey has just moved his whole family there to help set it up.',
+         'Daniel was sent to Queensland at 25 to run a job on his own. He interviewed his first hire at a pub and offered him a beer.',
+         'Proline has spent four years building a modular system. Jake says a Kensington job would take about six weeks stick built, and they plan to do it in six days.',
+         'A 60 hour week on a facade gets you around 30 hours of real work.',
+         'They lock in Praxa, the productivity drink they are aiming to release in March 2027.'],
+        '<p>Jake Gorry, Director of Proline Group, and Daniel Alizzi from Complex Facade Install Pty Ltd sit down without a guest. Episode 18 is recorded in their brand new podcast room, nine months after they started and three moves later. It is about taking their businesses interstate, building modular, running massive jobs, and why the old way of doing things will not hold up anymore.</p><p>Daniel opens with Adelaide, which is signed and sealed, and why you cannot copy and paste a business into a new state. He tells the story of being sent to Queensland at 25 to run a job on his own, interviewing his first hire at a pub and offering him a beer, and why Brucey is on his hip this time. They talk about taking a few of your best people with you, how every state has its own rules and its own people, and why Daniel\'s definition of success is leaving a state in a better spot than he found it. Jake walks through the modular system, what building the ground floor of Footscray Hospital piece by piece taught them about site time, and getting into Alex Hormozi\'s scaling course in Vegas. He works 80 to 100 hours a week, but he cannot do 14 hours every day in the Fab Shop for four years and expect the business to grow. On the big jobs, Daniel says you build a hospital one panel at a time and one area at a time, and that you can be the busiest idiot on the job and get zero productivity. Jake finishes on what the industry has done for his family, and they say the plan is a new episode every week next year.</p>',
+        ),
 }
 
 # Episode 17: the RSS title still carries the old "tallest tower in the southern hemisphere" wording.
 # Use our own card title and URL on this site until the platform titles are corrected.
 ARTICLES['17']['card_title'] = 'Darcy Holden on running Australia 108 at 25 and starting 2MORO Group'
 ARTICLES['17']['slug'] = '17-darcy-holden-australia-108-2moro-group'
+
+# Episode 18 is hosts only, so there is no guest profile. The card and page use the RSS title.
+# YouTube An1ksKSZTpo is the 9 Dec 2026 upload. Its on-platform title differs from the RSS title.
