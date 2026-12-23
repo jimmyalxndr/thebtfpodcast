@@ -64,11 +64,18 @@ def fetch():
             'audioUrl': enc.get('url') if enc is not None else '',
             'rssImage': img.get('href') if img is not None else '/cover.jpg',
             'image': '/cover.jpg',
-            'descriptionHtml': desc,
+            'descriptionHtml': article.get('notes') or desc,
             'excerpt': article.get('deck') or excerpt(plain(desc)),
             'article': article,
             'youtube': YOUTUBE.get(ep, ''),
         })
+    # RSS.com currently lists episode 18 ahead of episode 19. Newest first.
+    def episode_key(item):
+        try:
+            return int(item.get('episode') or 0)
+        except Exception:
+            return 0
+    out.sort(key=episode_key, reverse=True)
     return out
 
 def put(path, content):
