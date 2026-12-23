@@ -17,6 +17,7 @@ YOUTUBE = {
     '16': '93toSIAvpME',
     '17': 'MV9eboauaeQ',
     '18': 'An1ksKSZTpo',
+    '19': 'aZxGfd-y_30',
 }
 
 def A(kicker, headline, deck, takes, body):
@@ -101,6 +102,15 @@ ARTICLES = {
          'They lock in Praxa, the productivity drink they are aiming to release in March 2027.'],
         '<p>Jake Gorry, Director of Proline Group, and Daniel Alizzi from Complex Facade Install Pty Ltd sit down without a guest. Episode 18 is recorded in their brand new podcast room, nine months after they started and three moves later. It is about taking their businesses interstate, building modular, running massive jobs, and why the old way of doing things will not hold up anymore.</p><p>Daniel opens with Adelaide, which is signed and sealed, and why you cannot copy and paste a business into a new state. He tells the story of being sent to Queensland at 25 to run a job on his own, interviewing his first hire at a pub and offering him a beer, and why Brucey is on his hip this time. They talk about taking a few of your best people with you, how every state has its own rules and its own people, and why Daniel\'s definition of success is leaving a state in a better spot than he found it. Jake walks through the modular system, what building the ground floor of Footscray Hospital piece by piece taught them about site time, and getting into Alex Hormozi\'s scaling course in Vegas. He works 80 to 100 hours a week, but he cannot do 14 hours every day in the Fab Shop for four years and expect the business to grow. On the big jobs, Daniel says you build a hospital one panel at a time and one area at a time, and that you can be the busiest idiot on the job and get zero productivity. Jake finishes on what the industry has done for his family, and they say the plan is a new episode every week next year.</p>',
         ),
+    '19': A('Guest: Brad Riddle', 'Brad Riddle on racing Moab 240 and building Hurt Locker',
+        'Owner of Hurt Locker, on a 240 mile ultramarathon, a gym that started with 36 members, and putting family first.',
+        ['Brad went into Moab 240 carrying a fractured femur, a torn meniscus and a strained MCL, and kept it to himself.',
+         'His knee kept giving way in the first 8km and he found himself at the back of a field of around 350 runners.',
+         'He passed 32 people on the first night. When the weather stopped the race, he was inside the top 100.',
+         'He took over a struggling Richmond gym with 36 members and turned it into Hurt Locker.',
+         'He and Tim kept the business going through the COVID lockdowns with black tarps over the windows and 3am sessions in the park.'],
+        '<p>Brad Riddle, owner of Hurt Locker, joins Jake and Daniel for Episode 19. He talks about taking on Moab 240, one of the hardest 240 mile ultramarathons in the world, and what it takes to build a gym from 36 members into two studios, an online coaching business and a clothing brand while raising three kids.</p><p>Brad went into Moab carrying a fractured femur, a torn meniscus and a strained MCL, and kept it to himself. His knee kept giving way in the first 8km and he found himself at the back of a field of around 350 runners. He kept repeating, "if the shot clock\'s still going, we\'re in the game", passed 32 people on the first night, and kept going through a cyclone, flooded river crossings and a sub-zero climb. When the weather stopped the race, he was inside the top 100. Halfway through, his crew told him his training partner Sean had been taken to hospital, and Brad explains how a medic spotted the warning signs that saved Sean\'s life.</p><p>Before any of that, Brad walks through how he took over a struggling Richmond gym with 36 members and turned it into Hurt Locker. He and Tim kept the business going through the COVID lockdowns with black tarps over the windows and 3am sessions in the park. Sean and Tim both walked in at a crossroads and ended up part owners. Brad also gets into the standards he holds his team to, why he thinks you have to practise what you preach, building Charlie Mike and Hurt Locker online, and why being a husband and a father comes before being an athlete.</p>',
+        ),
 }
 
 # Episode 17: the RSS title still carries the old "tallest tower in the southern hemisphere" wording.
@@ -110,3 +120,49 @@ ARTICLES['17']['slug'] = '17-darcy-holden-australia-108-2moro-group'
 
 # Episode 18 is hosts only, so there is no guest profile. The card and page use the RSS title.
 # YouTube An1ksKSZTpo is the 9 Dec 2026 upload. Its on-platform title differs from the RSS title.
+
+# Episode 19 is Brad Riddle of Hurt Locker. The card uses the RSS title.
+# YouTube aZxGfd-y_30 is the 23 Dec 2026 upload.
+# The live RSS description is shorter than the published show notes and omits the FOLLOW links,
+# so the episode page uses the published notes below.
+ARTICLES['19']['notes'] = (
+    '<p>In Episode 19 of Behind the Facade, Jake and Daniel sit down with Brad Riddle, owner of Hurt Locker, for a conversation about taking on Moab 240, one of the hardest 240 mile ultramarathons in the world, and what it takes to build a gym from 36 members into two studios, an online coaching business and a clothing brand while raising three kids.</p>'
+    '<p>Brad went into Moab carrying a fractured femur, a torn meniscus and a strained MCL, and kept it to himself. His knee kept giving way in the first 8km and he found himself at the back of a field of around 350 runners. He talks about the line he kept repeating to himself, "if the shot clock\'s still going, we\'re in the game", how he passed 32 people on the first night, and the cyclone, flooded river crossings and sub-zero climb that followed. When the weather stopped the race, he was inside the top 100. Halfway through, his crew told him his training partner Sean had been taken to hospital, and Brad explains how a medic spotted the warning signs that saved Sean\'s life.</p>'
+    '<p>Before any of that, Brad walks through how he took over a struggling Richmond gym with 36 members and turned it into Hurt Locker, how he and Tim kept the business going through the COVID lockdowns with black tarps over the windows and 3am sessions in the park, and the stories of Sean and Tim, two guys who walked in at a crossroads and ended up part owners. He also gets into the standards he holds his team to, why he thinks you have to practise what you preach, building Charlie Mike and Hurt Locker online, and why being a husband and a father comes before being an athlete.</p>'
+    '<p>If you\'re building a business, leading a team, or trying to chase big goals while raising a family, there\'s a lot in this one about standards, loyalty and showing up every day.</p>'
+    '<p>Timestamps:</p>'
+    '<p>00:00 Episode 19 and Brad\'s list of endurance achievements</p>'
+    '<p>03:35 What makes Moab 240 so hard, and getting picked in the ballot</p>'
+    '<p>09:56 Sean\'s journey from crane driver to part owner, and the standard at Hurt Locker</p>'
+    '<p>16:29 Tim, from cutting down trees to part owner</p>'
+    '<p>20:59 Keeping Hurt Locker going through the COVID lockdowns</p>'
+    '<p>24:44 The culture at Hurt Locker and the people in the room</p>'
+    '<p>31:22 How Hurt Locker started with 36 members</p>'
+    '<p>38:45 Practise what you preach, and why it\'s called Hurt Locker</p>'
+    '<p>45:03 The fractured femur nobody knew about</p>'
+    '<p>52:09 "If the shot clock\'s still going, we\'re in the game"</p>'
+    '<p>56:15 Coming back from the back of the field on night one</p>'
+    '<p>01:03:05 The cyclone, the flooded river crossing and the climb</p>'
+    '<p>01:10:58 Sean taken to hospital, and the medic who saved his life</p>'
+    '<p>01:19:34 Carryover into work and family</p>'
+    '<p>01:23:45 Charlie Mike and building the clothing brand</p>'
+    '<p>01:32:03 Hurt Locker online, building your own app and needing the right people</p>'
+    '<p>01:45:49 Question time: grit, doing hard things and juggling it all</p>'
+    '<p>02:01:05 Where Brad wants Hurt Locker to be in five years</p>'
+    '<p>ABOUT BEHIND THE FACADE</p>'
+    '<p>Behind the Facade is a construction podcast hosted by Jake Gorry, Director of Proline Group, and Daniel Alizzi from Complex Facade Install Pty Ltd. The podcast goes behind the scenes of the facade, cladding, glazing and construction industry, sharing real conversations about business, leadership, site work, project delivery, culture and the people building the industry from the ground up.</p>'
+    '<p>FOLLOW BRAD RIDDLE AND HURT LOCKER</p>'
+    '<p>Website: <a href="https://hurtlockerrichmond.com.au/" target="_blank" rel="noreferrer">https://hurtlockerrichmond.com.au/</a></p>'
+    '<p>Instagram: <a href="https://www.instagram.com/hurtlockerrichmond/" target="_blank" rel="noreferrer">https://www.instagram.com/hurtlockerrichmond/</a></p>'
+    '<p>Facebook: <a href="https://www.facebook.com/hurtlockerrichmond/" target="_blank" rel="noreferrer">https://www.facebook.com/hurtlockerrichmond/</a></p>'
+    '<p>FOLLOW JAKE GORRY AND PROLINE GROUP</p>'
+    '<p>Personal LinkedIn: <a href="https://www.linkedin.com/in/jake-gorry-87b30628b/" target="_blank" rel="noreferrer">https://www.linkedin.com/in/jake-gorry-87b30628b/</a></p>'
+    '<p>Company LinkedIn: <a href="https://au.linkedin.com/company/proline-aus" target="_blank" rel="noreferrer">https://au.linkedin.com/company/proline-aus</a></p>'
+    '<p>Personal Instagram: <a href="https://www.instagram.com/jakegorryy/" target="_blank" rel="noreferrer">https://www.instagram.com/jakegorryy/</a></p>'
+    '<p>Company Instagram: <a href="https://www.instagram.com/prolinegroupau/" target="_blank" rel="noreferrer">https://www.instagram.com/prolinegroupau/</a></p>'
+    '<p>FOLLOW DANIEL ALIZZI AND COMPLEX FACADE INSTALL PTY LTD</p>'
+    '<p>Personal LinkedIn: <a href="https://www.linkedin.com/in/daniel-alizzi-867595376/" target="_blank" rel="noreferrer">https://www.linkedin.com/in/daniel-alizzi-867595376/</a></p>'
+    '<p>Company LinkedIn: <a href="https://www.linkedin.com/company/complex-facade-install/" target="_blank" rel="noreferrer">https://www.linkedin.com/company/complex-facade-install/</a></p>'
+    '<p>Personal Instagram: <a href="https://www.instagram.com/danielalizzi03/" target="_blank" rel="noreferrer">https://www.instagram.com/danielalizzi03/</a></p>'
+    '<p>Company Instagram: <a href="https://www.instagram.com/complexfacadeinstallptyltd/" target="_blank" rel="noreferrer">https://www.instagram.com/complexfacadeinstallptyltd/</a></p>'
+)

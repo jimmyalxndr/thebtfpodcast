@@ -103,4 +103,14 @@ GUESTS = [
         'summary': 'Founder of 2MORO Group, who was project manager on Australia 108 at 25 years old.',
         'body': '<p>Darcy Holden was project manager on Australia 108 at 25 years old. He was on the job from day one in 2015 and stayed nearly six years, leading a team of 35 with an average age of 26 through 16 staged handovers to residents while the tower was still being built above them.</p><p>After Covid he backed himself to start 2MORO Group, which has just turned five and now has its own tower cranes on site. On Behind the Facade he talks about the handwritten book he made about the job, the Starburst, and what it cost him personally.</p>',
     },
+    {
+        'name': 'Brad Riddle',
+        'company': 'Hurt Locker',
+        'title': 'Owner',
+        'episode': '19',
+        'url': 'https://hurtlockerrichmond.com.au/',
+        'instagram': 'https://www.instagram.com/hurtlockerrichmond/',
+        'summary': 'Owner of Hurt Locker, who took over a struggling Richmond gym with 36 members and built it into two studios, an online coaching business and a clothing brand.',
+        'body': '<p>Brad Riddle is the owner of Hurt Locker. He took over a struggling Richmond gym with 36 members and turned it into Hurt Locker, with two studios, an online coaching business and a clothing brand, while raising three kids.</p><p>On Behind the Facade he talks about racing Moab 240 on a fractured femur, keeping Hurt Locker going through the COVID lockdowns, and why being a husband and a father comes before being an athlete.</p>',
+    },
 ]
